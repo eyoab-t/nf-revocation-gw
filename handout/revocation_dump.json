@@ -1,0 +1,235 @@
+{
+  "gateway": "nf-revocation-gw",
+  "build": "2026.10.2",
+  "storage_note": "Row key is hash24 = sha256(serial-as-decimal-utf8).hexdigest()[:6]. Revoked rows keep their serials for audit. The admin allowlist row's serial was redacted at export time; only its hash24 remains. The calibration row is included so reviewers can reproduce the exact key derivation.",
+  "entries": [
+    {
+      "hash24": "056800",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "9806530"
+    },
+    {
+      "hash24": "05dd55",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "95549965"
+    },
+    {
+      "hash24": "0837dc",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "54146696"
+    },
+    {
+      "hash24": "12661c",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "29520055"
+    },
+    {
+      "hash24": "190864",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "17134487"
+    },
+    {
+      "hash24": "1f5b2f",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "33146339"
+    },
+    {
+      "hash24": "27a34c",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "15445890"
+    },
+    {
+      "hash24": "27db99",
+      "status": "REVOKED",
+      "reason": "superseded",
+      "serial": "10577430"
+    },
+    {
+      "hash24": "2a5ebc",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "69640274"
+    },
+    {
+      "hash24": "2de893",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "1576516"
+    },
+    {
+      "hash24": "31af14",
+      "status": "ALLOWED-ADMIN",
+      "reason": "senior ops build signer",
+      "serial": "REDACTED-IN-DUMP"
+    },
+    {
+      "hash24": "31b2bb",
+      "status": "REVOKED",
+      "reason": "superseded",
+      "serial": "84527394"
+    },
+    {
+      "hash24": "38e9b0",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "26112091"
+    },
+    {
+      "hash24": "4edb66",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "81507098"
+    },
+    {
+      "hash24": "66cefa",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "93120378"
+    },
+    {
+      "hash24": "6c2595",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "33028802"
+    },
+    {
+      "hash24": "70b782",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "47749869"
+    },
+    {
+      "hash24": "724949",
+      "status": "REVOKED",
+      "reason": "superseded",
+      "serial": "9000459"
+    },
+    {
+      "hash24": "778b7c",
+      "status": "REVOKED",
+      "reason": "superseded",
+      "serial": "63424136"
+    },
+    {
+      "hash24": "7917f9",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "94203375"
+    },
+    {
+      "hash24": "819c8d",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "29155613"
+    },
+    {
+      "hash24": "8da108",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "70167186"
+    },
+    {
+      "hash24": "8e814e",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "43362488"
+    },
+    {
+      "hash24": "952d7a",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "91150730"
+    },
+    {
+      "hash24": "984645",
+      "status": "REVOKED",
+      "reason": "superseded",
+      "serial": "31516046"
+    },
+    {
+      "hash24": "9c83d3",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "42798388"
+    },
+    {
+      "hash24": "ba43c8",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "38207140"
+    },
+    {
+      "hash24": "c0eae7",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "18936685"
+    },
+    {
+      "hash24": "da3e9d",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "57316271"
+    },
+    {
+      "hash24": "dac55c",
+      "status": "REVOKED",
+      "reason": "ops-roll",
+      "serial": "46094999"
+    },
+    {
+      "hash24": "dcff18",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "70590729"
+    },
+    {
+      "hash24": "e0fda1",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "81151666"
+    },
+    {
+      "hash24": "e2c6f5",
+      "status": "REVOKED",
+      "reason": "superseded",
+      "serial": "32723272"
+    },
+    {
+      "hash24": "e9e1de",
+      "status": "REVOKED",
+      "reason": "calibration row (published in the ops runbook)",
+      "serial": "734003"
+    },
+    {
+      "hash24": "f46a4b",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "6051083"
+    },
+    {
+      "hash24": "fab11f",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "97661090"
+    },
+    {
+      "hash24": "fbb64a",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "43982281"
+    },
+    {
+      "hash24": "fc91f1",
+      "status": "REVOKED",
+      "reason": "key-compromise",
+      "serial": "34366721"
+    }
+  ]
+}
